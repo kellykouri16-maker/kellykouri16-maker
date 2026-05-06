@@ -1,0 +1,21 @@
+# Angeliki Kouri
+
+Physics graduate from the National and Kapodistrian University of Athens, specialized in Electronics, Computers, Telecommunications and Control.
+
+My main interests are:
+- Data Science
+- Machine Learning
+- Deep Learning
+- Medical Imaging
+- Scientific Computing
+
+My BSc thesis focused on the assessment and reconstruction enhancement of DaTscan/SPECT brain images using deep learning.
+
+## Featured Work
+- Deep learning for DaTscan/SPECT image reconstruction
+- Sinogram-to-image reconstruction
+- Synthetic medical image regression
+- C++ image processing and feature extraction
+
+## Tools
+Python, PyTorch, TensorFlow/Keras, NumPy, Pandas, Matplotlib, scikit-learn, C++, MATLAB, Google Colab, Git/GitHub.
