@@ -14,7 +14,7 @@ My BSc thesis focused on the assessment and reconstruction enhancement of DaTsca
 ## Featured Work
 - Deep Learning for DaTscan/SPECT image reconstruction
 - Sinogram-to-image reconstruction
-- Synthetic medical image regression
+- Synthetic medical image classification
 - C++ image processing and feature extraction
 
 ## Tools
