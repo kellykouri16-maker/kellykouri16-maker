@@ -12,7 +12,7 @@ My main interests are:
 My BSc thesis focused on the assessment and reconstruction enhancement of DaTscan/SPECT brain images using Deep Learning.
 
 ## Featured Work
-- Deep learning for DaTscan/SPECT image reconstruction
+- Deep Learning for DaTscan/SPECT image reconstruction
 - Sinogram-to-image reconstruction
 - Synthetic medical image regression
 - C++ image processing and feature extraction
